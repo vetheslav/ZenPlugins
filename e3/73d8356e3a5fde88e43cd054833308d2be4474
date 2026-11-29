@@ -1,0 +1,63 @@
+src/plugins/ffin-kz/__tests__/cashbacks/workflow.test.ts
+  s_0eec5c9a919314::t_8cd0660adf80c3 5,9
+src/plugins/ffin-kz/__tests__/converters/transactions/convertPdfStatementTransaction.test.ts
+  s_2dd94b97464e3e::t_e274cff58ff0f6 17,53,87,121,148,181,209,242,276,297,332,365
+src/plugins/ffin-kz/__tests__/converters/transactions/innerTransfer.test.ts
+  s_2dd94b97464e3e::t_b28426ab119826 1-130
+src/plugins/ffin-kz/__tests__/converters/transactions/outerTransfer.test.ts
+  s_2dd94b97464e3e::t_bff708d46084f5 1-97
+src/plugins/ffin-kz/__tests__/converters/transactions/purchase.test.ts
+  s_0eec5c9a919314::t_5c1e9fc7b66af9 1-2,4-23,25-27,29,31,33-36
+src/plugins/ffin-kz/__tests__/converters/transactions/skippedTransaction.test.ts
+  s_2dd94b97464e3e::t_48fd166f33025a 22
+src/plugins/ffin-kz/__tests__/index/statementImport.test.ts
+  s_0eec5c9a919314::t_cb17309d7f5177 1-82
+src/plugins/ffin-kz/api.ts
+  s_c98aeb66959817::t_57f6efff40b82c 2-3,139-149,278-308,322,495,509,515-516,521-525
+src/plugins/ffin-kz/converters/transactions.ts
+  s_c98aeb66959817::t_d04284968ba711 2,5,92-99,258-264,268-274,276-282,298-308
+src/plugins/ffin-kz/index.ts
+  s_c98aeb66959817::t_40ef328345de81 1-3,5,7-8,12,22-36,45-47,50,56,61-62
+src/plugins/ffin-kz/models.ts
+  s_0eec5c9a919314::t_c320c6437dbb12 46-57
+src/plugins/ffin-kz/preferences.xml
+  s_c98aeb66959817::t_17fbe6663bb0a6 5-7
+src/plugins/ffin-kz/transferCleanup.ts
+  s_c98aeb66959817::t_7c5292b7b04e4b 1-70
+src/plugins/ffin-kz/__tests__/index/statementMerge.test.ts
+  s_2dd94b97464e3e::t_65b2df660add17 1-3,5-31,34-38,40-41
+src/plugins/ffin-kz/statementMerge.ts
+  s_2dd94b97464e3e::t_485492e2bae484 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e373d8356e3a5fde88e43cd054833308d2be4474",
+  "prompts": {},
+  "sessions": {
+    "s_0eec5c9a919314": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21262-891f-7281-8a3b-f8127d0b0002",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    },
+    "s_2dd94b97464e3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a226df-19d9-7be0-8545-e88a477dd091",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    },
+    "s_c98aeb66959817": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20cdd-4fca-7f00-80c4-c3d6a50d4b8b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    }
+  }
+}
