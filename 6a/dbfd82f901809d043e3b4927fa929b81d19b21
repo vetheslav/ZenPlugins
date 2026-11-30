@@ -1,0 +1,31 @@
+src/receiptFetchers/mns-by/fetchApi.ts
+  s_0eec5c9a919314::t_db14dacd56a3f1 4,13-16,76
+src/receiptFetchers/mns-by/receiptForm.webview.ts
+  s_0eec5c9a919314::t_1e3647cf9d02be 75-87
+scripts/__tests__/pluginBuild.test.ts
+  s_40261a38069460::t_2a5ee678db726c 83-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6adbfd82f901809d043e3b4927fa929b81d19b21",
+  "prompts": {},
+  "sessions": {
+    "s_0eec5c9a919314": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21262-891f-7281-8a3b-f8127d0b0002",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    },
+    "s_40261a38069460": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d09-26b9-7380-afb7-32f54413af46",
+        "model": "unknown"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    }
+  }
+}
