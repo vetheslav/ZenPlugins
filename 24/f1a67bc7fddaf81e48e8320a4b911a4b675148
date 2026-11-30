@@ -1,0 +1,31 @@
+src/plugins/kaspi/__tests__/api/goldBalanceCertificateWrapped.json
+  s_65cbeb3a6aa9a0::t_c76c2fc13b8e03 1
+src/plugins/kaspi/__tests__/api/parseGoldBalanceCertificate.test.ts
+  s_65cbeb3a6aa9a0::t_d7ac20d2fcde35 1-82
+src/plugins/kaspi/api.ts
+  s_fc0d4e0162e0a3::t_c58d83bdd7ae05 301-305,376,451-453
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "24f1a67bc7fddaf81e48e8320a4b911a4b675148",
+  "prompts": {},
+  "sessions": {
+    "s_65cbeb3a6aa9a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22cf0-3e53-7632-a3d6-103f2b081c21",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    },
+    "s_fc0d4e0162e0a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c74-315b-7202-88d5-534b6c57fdba",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    }
+  }
+}
