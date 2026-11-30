@@ -1,0 +1,19 @@
+src/plugins/kaspi/__tests__/api/parseGoldBalanceCertificate.test.ts
+  s_fc0d4e0162e0a3::t_d852d8074ea7fa 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5fc16ea65524e089fe4c5c181a1bb150b287b1fa",
+  "prompts": {},
+  "sessions": {
+    "s_fc0d4e0162e0a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c74-315b-7202-88d5-534b6c57fdba",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    }
+  }
+}
