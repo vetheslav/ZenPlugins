@@ -1,0 +1,23 @@
+src/plugins/ffin-kz/index.ts
+  s_b1c7ba530337ad::t_89fea10b175f0c 13
+src/statementParsers/statement-ffin-kz/__tests__/cashbacks/workflow.test.ts
+  s_b1c7ba530337ad::t_0ea60fa3aafe4a 8-9,43-56,65,82,84,87,96,105
+src/statementParsers/statement-ffin-kz/parser.ts
+  s_b1c7ba530337ad::t_c843581f7459db 14,33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4c498dac78e1cc4d3c02c3dc1c521dece1512eef",
+  "prompts": {},
+  "sessions": {
+    "s_b1c7ba530337ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2f8-0c9a-79e0-aed1-5f5735ef38ac",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    }
+  }
+}
