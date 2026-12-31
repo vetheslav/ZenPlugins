@@ -1,0 +1,21 @@
+src/plugins/bcc-kz/__tests__/sessionRecovery.test.ts
+  s_2ff3ef2a20b4ae::t_cf7fbe16749944 7,26-48
+src/plugins/bcc-kz/api.js
+  s_2ff3ef2a20b4ae::t_89ce57cbc937b0 274-275,293,298-303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fffe3f6cb5b04ca4790316b0fd8bdbd4c77e22ad",
+  "prompts": {},
+  "sessions": {
+    "s_2ff3ef2a20b4ae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cc05-35a1-70b3-8be0-b1c6be194684",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Slava Shahoika <vistova@gmail.com>"
+    }
+  }
+}
